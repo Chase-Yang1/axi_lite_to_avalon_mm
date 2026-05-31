@@ -1,0 +1,14 @@
+# Simulation artifacts
+sim/simv
+sim/simv.daidir/
+sim/csrc/
+sim/log/
+sim/verdiLog/
+sim/*.fsdb
+sim/*.log
+sim/novas.*
+sim/ucli.key
+sim/vc_hdrs.h
+sim/*.vpd
+sim/*.vcd
+sim/filelist.f
